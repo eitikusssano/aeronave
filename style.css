@@ -1,0 +1,40 @@
+body {
+    font-family: Arial, sans-serif;
+    background-color: #e0e0e0;
+    display: flex;
+    justify-content: center;
+    padding-top: 50px;
+}
+
+.painel {
+    background: white;
+    padding: 20px;
+    border-radius: 15px;
+    box-shadow: 0 0 10px rgba(0,0,0,0.2);
+    text-align: center;
+    width: 400px;
+}
+
+#imagem-aviao {
+    width: 150px;
+    margin: 20px 0;
+    transition: transform 1s, border 0.5s; /* Suaviza a animação */
+    
+    border-radius: 10px;
+}
+
+/* Classes que o JS vai adicionar */
+.voando {
+    transform: translateY(-50px) translateX(20px); /* Sobe e vai pro lado */
+    border-color: green !important;
+}
+
+.no-solo {
+    border-color: red !important;
+}
+
+button {
+    margin: 5px;
+    padding: 10px;
+    cursor: pointer;
+}

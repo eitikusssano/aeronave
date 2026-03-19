@@ -1,0 +1,30 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+    <meta charset="UTF-8">
+    <title>Aeroporto Inteligente - Voo Digital</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <div class="painel">
+        <h1>Painel de Controle de Voo</h1>
+        
+        <div id="info-voo">
+            <p>Código: <span id="txt-codigo">---</span></p>
+            <p>Origem/Destino: <span id="txt-rota">---</span></p>
+            <p>Status: <span id="txt-status">Aguardando</span></p>
+            <p>Altitude: <span id="txt-altitude">0</span> m</p>
+        </div>
+
+        <img src="adesivo-de-desenho-de-aviao-em-fundo-branco_1308-76926.avif" id="imagem-aviao" alt="Avião">
+
+        <div class="controles">
+            <button onclick="meuVoo.decolar()">Decolar</button>
+            <button onclick="meuVoo.pousar()">Pousar</button>
+            <button onclick="meuVoo.subir()">Subir (Altitude)</button>
+        </div>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>
